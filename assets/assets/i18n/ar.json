@@ -466,5 +466,16 @@
   "gift.inWallet": "هذه الهدية في محفظة يو جيفت. تُنفق برمز QR الخاص بالمحفظة من التطبيق.",
   "gift.appStore": "App Store",
   "gift.googlePlay": "Google Play",
-  "gift.appSoon": "تطبيق يو جيفت في الطريق. هديتك محفوظة هنا حتى ذلك الحين."
+  "gift.appSoon": "تطبيق يو جيفت في الطريق. هديتك محفوظة هنا حتى ذلك الحين.",
+
+  "errors.voucher.amountStep": "المبالغ تكون بمضاعفات {step} دنانير.",
+  "errors.payment.returnUrlNotAllowed": "عنوان العودة هذا ليس من عناويننا.",
+  "errors.validation.isEmail": "أدخل بريدًا إلكترونيًا صحيحًا.",
+  "errors.validation.isIn": "هذه ليست من القيم المسموح بها.",
+  "errors.address.notFound": "لم نجد هذا العنوان.",
+  "errors.address.limit": "يمكنك حفظ {max} عناوين كحد أقصى.",
+  "errors.wallet.sentToSomeoneElse": "أُرسلت هذه الهدية إلى شخص آخر، فهي تذهب إلى محفظته لا إلى محفظتك.",
+  "errors.upload.missingFile": "اختر ملفًا لرفعه.",
+  "errors.upload.unsupportedType": "استخدم صورة PNG أو JPEG أو WebP أو SVG.",
+  "errors.order.notFound": "لم نعثر على هذا الطلب."
 }

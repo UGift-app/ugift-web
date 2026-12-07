@@ -466,5 +466,16 @@
   "gift.inWallet": "This gift is in a U GIFT wallet. It is spent with the wallet QR in the app.",
   "gift.appStore": "App Store",
   "gift.googlePlay": "Google Play",
-  "gift.appSoon": "The U GIFT app is on its way. Your gift waits here until then."
+  "gift.appSoon": "The U GIFT app is on its way. Your gift waits here until then.",
+
+  "errors.voucher.amountStep": "Amounts go in steps of {step} JOD.",
+  "errors.payment.returnUrlNotAllowed": "That return address isn't one of ours.",
+  "errors.validation.isEmail": "Enter a valid email address.",
+  "errors.validation.isIn": "That is not one of the allowed values.",
+  "errors.address.notFound": "We could not find that address.",
+  "errors.address.limit": "You can keep up to {max} addresses.",
+  "errors.wallet.sentToSomeoneElse": "This gift was sent to someone else. It goes into their wallet, not yours.",
+  "errors.upload.missingFile": "Choose a file to upload.",
+  "errors.upload.unsupportedType": "Use a PNG, JPEG, WebP or SVG image.",
+  "errors.order.notFound": "We could not find that order."
 }
